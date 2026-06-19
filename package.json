@@ -1,0 +1,14 @@
+{
+  "name": "@limespaces/shared",
+  "module": "src/index.ts",
+  "exports": {
+    "import": "./src/index.ts"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

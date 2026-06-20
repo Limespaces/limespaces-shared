@@ -41,4 +41,11 @@ export class Dto_Workspace_GetAll extends $Dto_Workspace {
 export class Dto_Workspace_Get extends $Dto_Workspace {
   @Expose()
   workspaceContainer!: $Dto_WorkspaceContainer | null;
+
+  @Expose()
+  dockerContainerState!: string;
+
+  constructor(partial: Partial<Dto_Workspace_Get>) {
+    super(partial);
+  }
 }

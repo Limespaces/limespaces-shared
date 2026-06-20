@@ -37,3 +37,8 @@ export class Dto_Workspace_GetAll extends $Dto_Workspace {
   @Expose()
   workspaceContainer!: $Dto_WorkspaceContainer | null;
 }
+
+export class Dto_Workspace_Get extends $Dto_Workspace {
+  @Expose()
+  workspaceContainer!: $Dto_WorkspaceContainer | null;
+}

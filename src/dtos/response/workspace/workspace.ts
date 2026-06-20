@@ -1,6 +1,6 @@
 import { Expose } from "class-transformer";
-import { BaseDto } from "../../utils/dto";
-import type { EWorkspaceContainerState } from "../../types/workspace";
+import { BaseDto } from "../../../utils/dto";
+import type { EWorkspaceContainerState } from "../../../types/workspace";
 
 class $Dto_Workspace extends BaseDto<$Dto_Workspace> {
   @Expose()
